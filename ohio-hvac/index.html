@@ -701,7 +701,7 @@ html,body{overflow-x:hidden}
 </div>
 <div class="lead-form">
 <h3>Request Free Quotes</h3>
-<form class="ohio-hvac-form" data-netlify="true" data-netlify-honeypot="bot-field" name="ohio-hvac-lead" onsubmit="ohvacSubmit(event)">
+<form class="ohio-hvac-form" data-netlify="true" data-netlify-honeypot="bot-field" name="ohio-hvac-lead" onsubmit="ohvacSubmit(event)"><p style="display:none"><label>Skip: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <input name="form-name" type="hidden" value="ohio-hvac-lead"/>
 <div class="form-row">
 <div class="form-group">
@@ -1452,7 +1452,7 @@ const ohioCities = [
     });
   </script>
 <!-- Hidden static form so Netlify Forms registers "ohio-hvac-lead" (JS form uses the same name) -->
-<form name="ohio-hvac-lead" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
+<form name="ohio-hvac-lead" data-netlify="true" data-netlify-honeypot="bot-field" hidden><p style="display:none"><label>Skip: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
   <input type="text" name="name" />
   <input type="tel" name="phone" />
   <input type="email" name="email" />

@@ -216,7 +216,7 @@ html,body{overflow-x:hidden}
           <h3>Emergency HVAC Help</h3>
           <p>Call now for same-day emergency service across Ohio. Technicians available 24 hours, 365 days a year.</p>
           <a href="tel:6143444851" class="emerg-phone">614-344-4851</a>
-          <form class="sidebar-form ohio-hvac-form" name="ohio-hvac-lead" netlify onsubmit="ohvacSubmit(event)">
+          <form class="sidebar-form ohio-hvac-form" name="ohio-hvac-lead" netlify onsubmit="ohvacSubmit(event)" data-netlify-honeypot="bot-field"><p style="display:none"><label>Skip: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
   <input type="hidden" name="form-name" value="ohio-hvac-lead">
   <input type="text" name="name" placeholder="Your name" required>
             <input type="tel" name="phone" placeholder="Phone number" required>
