@@ -5,6 +5,7 @@
    CallRail swap.js auto-captures the submission (no extra code needed) */
 (function(){
   'use strict';
+  var LOAD_TIME = Date.now();
 
   function encode(data){
     return Object.keys(data)
@@ -14,6 +15,7 @@
 
   function onSubmit(e){
     e.preventDefault();
+    if (Date.now() - LOAD_TIME < 3000) { return; } // time-trap: drop bot-fast submissions
     var form = e.target;
     var btn  = form.querySelector('[type="submit"]');
     if(btn){ btn.textContent='Sending...'; btn.disabled=true; }
