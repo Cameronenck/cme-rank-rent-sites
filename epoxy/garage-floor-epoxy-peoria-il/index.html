@@ -366,6 +366,24 @@ textarea{resize:vertical;min-height:80px}
 .blog-breadcrumb li+li::before{content:"/";color:var(--line)}
 .blog-breadcrumb a{color:var(--primary-700)}
 .blog-breadcrumb a:hover{color:var(--accent)}
+.direct-answer{max-width:760px;margin:18px 32px 22px;padding:18px 22px;
+  background:var(--gold-pale);border-left:4px solid var(--gold);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);text-align:left}
+.direct-answer p{margin:0;color:var(--body-color);font-size:15.5px;line-height:1.7}
+.direct-answer a{color:var(--accent);font-weight:700;text-decoration:underline}
+.direct-answer a:hover{color:var(--accent-hover)}
+.cost-table-wrap{overflow-x:auto;max-width:900px;margin:24px auto 18px;padding:0 20px}
+.cost-table{width:100%;border-collapse:collapse;background:#fff;text-align:left;
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.cost-table th{background:var(--primary-950);color:#fff;padding:16px 20px;
+  font-family:var(--font-body);font-size:13px;font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase}
+.cost-table td{padding:15px 20px;font-size:14.5px;border-bottom:1px solid var(--line);
+  color:var(--body-color);vertical-align:top}
+.cost-table tr:last-child td{border-bottom:none}
+.cost-table tbody tr:nth-child(even) td{background:var(--cream-2)}
+.cost-table tbody tr:nth-child(odd) td{background:#fff}
+.cost-table .cost-range{font-family:var(--font-heading);font-weight:700;color:var(--ink);white-space:nowrap}
 @media(max-width:1024px){
   .local-cards{grid-template-columns:repeat(2,1fr)}
   .reviews-grid{grid-template-columns:repeat(2,1fr)}
@@ -402,6 +420,11 @@ textarea{resize:vertical;min-height:80px}
   .hero-ctas{flex-direction:column}
   .topbar-inner{padding:0 20px}
   .final-cta-actions{flex-direction:column}
+  .direct-answer{margin:16px 20px 20px;padding:16px 18px}
+  .direct-answer p{font-size:15px}
+  .cost-table-wrap{padding:0 16px;margin:20px auto 16px}
+  .cost-table th,.cost-table td{padding:12px 14px;font-size:13px}
+  .cost-table .cost-range{white-space:normal}
 }
 </style>
 <script type="application/ld+json">
@@ -517,6 +540,9 @@ textarea{resize:vertical;min-height:80px}
   <div class="inner">
     <p class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/#services">Services</a><span>/</span>Garage Floor Epoxy in Peoria, IL</p>
     <h1>Garage Floor Epoxy in <em>Peoria, IL</em></h1>
+    <div class="direct-answer">
+      <p>Garage floor epoxy in Peoria includes diamond grinding, crack repair, moisture testing, primer, flake or metallic body coats, and a polyaspartic topcoat. Typical Peoria pricing is $3&ndash;$5 per sq ft for standard flake, $5&ndash;$7 for premium polyaspartic, and $8&ndash;$12 for metallic. Call <a href="tel:3094872138">309-487-2138</a>.</p>
+    </div>
     <p class="hero-sub">Professional epoxy coating systems for residential garages across Peoria, Morton, Dunlap, East Peoria, and Washington. Diamond-ground prep. Polyaspartic topcoat. Built to handle Illinois winters.</p>
     <div class="hero-btns">
       <a href="tel:3094872138" class="btn-hero"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Call 309-487-2138</a>
@@ -571,11 +597,34 @@ textarea{resize:vertical;min-height:80px}
   <div class="inner">
     <h2>What Does It Cost?</h2>
     <p class="pricing-sub">Typical price ranges for the Peoria, IL market. Your exact quote depends on square footage, floor condition, and finish selected.</p>
-    <div class="pricing-grid">
-  <div class="price-card"><div class="pname">Standard Flake Epoxy</div><div class="prange">$3&ndash;$5</div><div class="punit">per sq ft installed</div><div class="pnote">2-car garage (400&ndash;500 sq ft): $1,200&ndash;$2,500 typical</div></div>
-  <div class="price-card"><div class="pname">Premium Polyaspartic System</div><div class="prange">$5&ndash;$7</div><div class="punit">per sq ft installed</div><div class="pnote">Faster cure, UV stable, harder topcoat for heavy use</div></div>
-  <div class="price-card"><div class="pname">Metallic Epoxy</div><div class="prange">$8&ndash;$12</div><div class="punit">per sq ft installed</div><div class="pnote">Showroom finish — each floor is one of a kind</div></div>
-</div>
+    <div class="cost-table-wrap">
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th scope="col">System</th>
+            <th scope="col">Installed price</th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Standard Flake Epoxy</td>
+            <td class="cost-range">$3&ndash;$5 per sq ft installed</td>
+            <td>2-car garage (400&ndash;500 sq ft): $1,200&ndash;$2,500 typical</td>
+          </tr>
+          <tr>
+            <td>Premium Polyaspartic System</td>
+            <td class="cost-range">$5&ndash;$7 per sq ft installed</td>
+            <td>Faster cure, UV stable, harder topcoat for heavy use</td>
+          </tr>
+          <tr>
+            <td>Metallic Epoxy</td>
+            <td class="cost-range">$8&ndash;$12 per sq ft installed</td>
+            <td>Showroom finish — each floor is one of a kind</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
     <p class="pricing-disclaimer">All price ranges are estimates based on typical Peoria-area projects. Contact us for a firm quote specific to your floor.</p>
   </div>
 </section>
