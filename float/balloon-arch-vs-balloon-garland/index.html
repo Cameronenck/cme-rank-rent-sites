@@ -94,8 +94,8 @@ nav a:hover{color:var(--accent)}
 .hero-bg{position:absolute;inset:0;background-image:url('/images/hero.webp');background-size:cover;background-position:center}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(120deg,rgba(30,21,40,.82) 40%,rgba(45,36,56,.55) 100%)}
 .hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:80px 40px;display:grid;grid-template-columns:1fr 400px;gap:60px;align-items:center;width:100%}
-.hero-text h1{font-size:clamp(2rem,4vw,3.2rem);color:#fff;margin-bottom:20px;line-height:1.15}
-.hero-text h1 em{color:var(--gold-soft);font-style:italic}
+.hero-text h1,.hero-text h2{font-size:clamp(2rem,4vw,3.2rem);color:#fff;margin-bottom:20px;line-height:1.15}
+.hero-text h1 em,.hero-text h2 em{color:var(--gold-soft);font-style:italic}
 .hero-text p{color:rgba(255,255,255,.85);font-size:18px;margin-bottom:32px;line-height:1.6}
 .hero-bullets{list-style:none;margin-bottom:32px;display:flex;flex-direction:column;gap:10px}
 .hero-bullets li{color:rgba(255,255,255,.9);font-size:15px;padding-left:24px;position:relative}
@@ -264,7 +264,7 @@ nav a:hover{color:var(--accent)}
   .about-img-frame::before{display:none}
   .footer-grid{grid-template-columns:1fr}
   .footer-bottom{flex-direction:column;gap:8px;text-align:center}
-  .hero-text h1{font-size:2rem}
+  .hero-text h1,.hero-text h2{font-size:2rem}
   .mobile-sticky{display:block}
   .area-section,.promise-section,.cta-band,.how-section,.faq-section,.blog-section,.reviews-section,.gallery-section,.about-section,.services-section{padding-left:20px;padding-right:20px}
 }
@@ -358,7 +358,7 @@ html,body{overflow-x:hidden}
 <div class="hero-overlay"></div>
 <div class="hero-content">
 <div class="hero-text">
-<h1>Balloon Arches &amp; <em>Event Styling</em> in Lancaster, PA</h1>
+<h2>Balloon Arches &amp; <em>Event Styling</em> in Lancaster, PA</h2>
 <p>Custom balloon installations for weddings, birthdays, baby showers, graduations, and corporate events. We design, deliver, and install everything — you just show up and enjoy.</p>
 <ul class="hero-bullets">
 <li>Custom designs for any color palette or theme</li>
