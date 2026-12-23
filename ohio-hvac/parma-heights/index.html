@@ -384,9 +384,11 @@ html, body { overflow-x: hidden; }
         <p>Licensed Parma Heights HVAC contractors — free estimates, no obligation.</p>
         <form name="ohio-hvac-lead" class="ohio-hvac-form" netlify onsubmit="ohvacSubmit(event)" data-netlify-honeypot="bot-field"><p style="display:none"><label>Skip: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
   <input type="hidden" name="form-name" value="ohio-hvac-lead">
+  <input type="hidden" name="city" value="">
+  <input type="hidden" name="message" value="">
   <input type="hidden" name="source-city" value="parma-heights">
   <div class="form-group"><label>Full Name</label><input type="text" name="name" placeholder="Your name" required></div>
-          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="(PAR) 555-0100" required></div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" name="phone" placeholder="(PAR) 555-0100" required></div>
           <div class="form-group"><label>Email Address</label><input type="email" name="email" placeholder="you@example.com"></div>
           <div class="form-group"><label>Service Needed</label>
             <select name="service" required>
