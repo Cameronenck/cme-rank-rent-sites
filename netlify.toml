@@ -5,26 +5,6 @@
     X-Content-Type-Options = "nosniff"
 
 [[headers]]
-  for = "/"
-  [headers.values]
-    Content-Type = "text/html; charset=utf-8"
-
-[[headers]]
   for = "/*.html"
   [headers.values]
     Content-Type = "text/html; charset=utf-8"
-
-[[headers]]
-  for = "/privacy-policy"
-  [headers.values]
-    Content-Type = "text/html; charset=utf-8"
-
-[[headers]]
-  for = "/robots.txt"
-  [headers.values]
-    Content-Type = "text/plain; charset=utf-8"
-
-[[headers]]
-  for = "/sitemap.xml"
-  [headers.values]
-    Content-Type = "application/xml; charset=utf-8"
