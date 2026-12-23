@@ -24,7 +24,7 @@
     var els  = form.elements;
     var data = {'form-name': form.getAttribute('name') || 'ohio-hvac-lead'};
     for(var i=0; i<els.length; i++){
-      if(els[i].name && els[i].type !== 'submit' && els[i].type !== 'hidden'){
+      if(els[i].name && els[i].type !== 'submit'){
         data[els[i].name] = els[i].value || '';
       }
     }
