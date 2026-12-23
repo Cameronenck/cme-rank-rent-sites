@@ -14,6 +14,7 @@
   }
 
   function onSubmit(e){
+    if (e.defaultPrevented) { return; } // already handled: forms have both onsubmit and a listener
     e.preventDefault();
     if (Date.now() - LOAD_TIME < 3000) { return; } // time-trap: drop bot-fast submissions
     var form = e.target;
