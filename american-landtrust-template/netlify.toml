@@ -1,5 +1,6 @@
 [build]
   publish = "."
+  ignore = "bash \"$(git rev-parse --show-toplevel)/scripts/netlify-ignore.sh\""
 
 [[redirects]]
   from = "/index"
