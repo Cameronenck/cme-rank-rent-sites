@@ -63,7 +63,7 @@ h1,h2,h3,h4{font-family:var(--font-heading);color:var(--ink);line-height:1.15;fo
 .sources{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;margin-top:40px}
 .sources h2{font-size:1.2rem;margin-bottom:12px}
 .sources ul{margin:0 0 0 20px}
-.sources li{font-size:14px;color:var(--muted);margin-bottom:6px}
+.sources li{font-size:14px;color:var(--muted);margin-bottom:6px;overflow-wrap:anywhere;word-break:break-word}
 .cta-band{position:relative;padding:100px 0;text-align:center;background:linear-gradient(120deg,var(--navy-950) 0%,var(--navy) 100%)}
 .cta-band h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:#fff;margin-bottom:16px}
 .cta-band p{color:rgba(255,255,255,0.78);font-size:1.08rem;max-width:560px;margin:0 auto 32px}
@@ -71,6 +71,8 @@ h1,h2,h3,h4{font-family:var(--font-heading);color:var(--ink);line-height:1.15;fo
 .cta-band-phone:hover{color:var(--gold-soft)}
 .footer{background:var(--navy-950);color:rgba(255,255,255,0.75);padding:80px 0 40px}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:64px;margin-bottom:56px}
+.footer-brand .footer-phone{display:inline-flex;align-items:center;gap:8px;color:var(--gold-soft);font-weight:600;font-size:15px;margin-top:14px}
+.footer-brand .footer-phone:hover{color:#fff}
 .footer-brand p{font-size:14.5px;line-height:1.7;max-width:300px;margin-top:16px}
 .footer-brand .logo span{color:rgba(255,255,255,0.9)}
 .footer-col h3{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:18px}
@@ -82,12 +84,12 @@ h1,h2,h3,h4{font-family:var(--font-heading);color:var(--ink);line-height:1.15;fo
 .mobile-cta-bar a{flex:1;text-align:center;padding:14px;border-radius:var(--radius-sm);font-weight:700;font-size:15px}
 .mobile-cta-bar .mob-call{background:var(--navy-700);color:#fff}
 .mobile-cta-bar .mob-estimate{background:var(--red);color:#fff}
-@media(max-width:768px){body{padding-top:calc(64px + var(--topbar-height));padding-bottom:72px}--header-height:64px;.header-inner{padding:0 20px}.nav,.header-actions .header-phone,.header-cta{display:none}.menu-toggle{display:flex}.nav.mobile-open{display:flex;flex-direction:column;position:fixed;top:calc(var(--topbar-height) + 64px);left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:16px 24px;z-index:999;gap:4px}.nav.mobile-open a{padding:12px 0;border-bottom:1px solid var(--line)}.container{padding:0 20px}.footer-grid{grid-template-columns:1fr;gap:40px}.mobile-cta-bar{display:flex}.page-hero{padding:72px 0 48px}}
+@media(max-width:768px){body{padding-top:calc(64px + var(--topbar-height));padding-bottom:72px}:root{--header-height:64px}.header-inner{padding:0 20px}.nav,.header-actions .header-phone,.header-cta{display:none}.menu-toggle{display:flex}.nav.mobile-open{display:flex;flex-direction:column;position:fixed;top:calc(var(--topbar-height) + 64px);left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:16px 24px;z-index:999;gap:4px}.nav.mobile-open a{padding:12px 0;border-bottom:1px solid var(--line)}.container{padding:0 20px}.footer-grid{grid-template-columns:1fr;gap:40px}.mobile-cta-bar{display:flex}.page-hero{padding:72px 0 48px}.topbar-inner{padding:0 16px;gap:8px}.topbar .hours{display:none}.topbar-right{gap:8px}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="topbar"><div class="topbar-inner"><span class="flag-note"><span class="star">★</span> Cash offers for Peoria County houses</span><div class="topbar-right"><span class="hours">Peoria County cash buyer</span> <a data-tel href="/#offer"><span data-phone></span></a></div></div></div>
+<div class="topbar"><div class="topbar-inner"><span class="flag-note"><span class="star">★</span> Cash offers for Peoria County houses</span><div class="topbar-right"><span class="hours">Peoria County cash buyer</span> <a href="tel:+13092716949">(309) 271-6949</a></div></div></div>
 <header class="header" id="header">
 <div class="header-inner">
 <a class="logo" href="/"><div class="logo-icon"><svg fill="none" viewbox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><rect fill="#151d3b" height="44" rx="8" width="44"></rect><path d="M8 30 L22 16 L36 30" stroke="#c09a4e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path><path d="M13 30 L13 34 L31 34 L31 30" stroke="#fdfbf6" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path><path d="M10 34 L34 34" stroke="#9e1b2f" stroke-linecap="round" stroke-width="2"></path></svg></div><span>Peoria Cash Buyers</span></a>
@@ -98,7 +100,7 @@ h1,h2,h3,h4{font-family:var(--font-heading);color:var(--ink);line-height:1.15;fo
 <a href="/faq/">FAQ</a>
 <a href="/about/">About</a>
 </nav>
-<div class="header-actions"><a class="header-phone" data-tel href="/#offer"><span data-phone></span></a><a class="header-cta" href="/#offer">Get My Cash Offer</a></div>
+<div class="header-actions"><a class="header-phone" href="tel:+13092716949">(309) 271-6949</a><a class="header-cta" href="/#offer">Get My Cash Offer</a></div>
 <button aria-label="Toggle menu" class="menu-toggle" id="menu-toggle"><span></span><span></span><span></span></button>
 </div>
 </header>
@@ -141,19 +143,19 @@ h1,h2,h3,h4{font-family:var(--font-heading);color:var(--ink);line-height:1.15;fo
 </ul>
 </div>
 </div></section>
-<section class="cta-band"><div class="container"><h2>Want a cash number to compare?</h2><p>Ask for a no-obligation offer and set it next to a listing net sheet.</p><a class="btn btn-red" href="/#offer">Get My Cash Offer</a><br><a class="cta-band-phone" data-tel href="/#offer"><span data-phone></span></a></div></section>
+<section class="cta-band"><div class="container"><h2>Want a cash number to compare?</h2><p>Ask for a no-obligation offer and set it next to a listing net sheet.</p><a class="btn btn-red" href="/#offer">Get My Cash Offer</a><br><a class="cta-band-phone" href="tel:+13092716949">(309) 271-6949</a></div></section>
 </main>
 
 <footer class="footer"><div class="container">
 <div class="footer-grid">
-<div class="footer-brand"><a class="logo" href="/"><div class="logo-icon" style="width:36px;height:36px"><svg fill="none" viewbox="0 0 44 44"><rect fill="#222c55" height="44" rx="8" width="44"></rect><path d="M8 30 L22 16 L36 30" stroke="#c09a4e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div><span>Peoria Cash Buyers</span></a><p>We buy houses for cash in Peoria County, Illinois. No fees, no agent commissions, no repairs.</p></div>
+<div class="footer-brand"><a class="logo" href="/"><div class="logo-icon" style="width:36px;height:36px"><svg fill="none" viewbox="0 0 44 44"><rect fill="#222c55" height="44" rx="8" width="44"></rect><path d="M8 30 L22 16 L36 30" stroke="#c09a4e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div><span>Peoria Cash Buyers</span></a><p>Cash offers for houses in Peoria, Bartonville, Chillicothe, Dunlap, and the rest of Peoria County. No listing and no repair list.</p><a class="footer-phone" href="tel:+13092716949"><svg viewbox="0 0 24 24" style="width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>(309) 271-6949</a></div>
 <div class="footer-col"><h3>Ways We Buy</h3><ul><li><a href="/we-buy-houses/">We Buy Houses</a></li><li><a href="/sell-as-is/">Sell As-Is</a></li><li><a href="/inherited-property/">Inherited Property</a></li><li><a href="/foreclosure/">Foreclosure</a></li><li><a href="/rental-property/">Tired Landlord</a></li></ul></div>
 <div class="footer-col"><h3>Company</h3><ul><li><a href="/how-it-works/">How It Works</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li></ul></div>
 </div>
 <div class="footer-bottom"><span>© 2026 Peoria Cash Buyers. All rights reserved. Serving Peoria County, Illinois.</span><span>Peoria Cash Buyers is a brand of TruOffer LLC.</span></div>
 </div></footer>
 
-<div class="mobile-cta-bar"><a class="mob-call" data-tel href="/#offer"><span data-phone></span></a><a class="mob-estimate" href="/#offer">Get Offer</a></div>
+<div class="mobile-cta-bar"><a class="mob-call" href="tel:+13092716949">(309) 271-6949</a><a class="mob-estimate" href="/#offer">Get Offer</a></div>
 
 <script>
 window.SITE_PHONE = '(309) 271-6949';
