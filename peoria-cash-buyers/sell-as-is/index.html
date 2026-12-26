@@ -442,6 +442,8 @@
     .footer-brand .logo { margin-bottom: 18px; }
     .footer-brand .logo span { color: rgba(255,255,255,0.9); }
     .footer-brand p { font-size: 14.5px; line-height: 1.7; max-width: 300px; }
+    .footer-brand .footer-phone { display: inline-flex; align-items: center; gap: 8px; color: var(--gold-soft); font-weight: 600; font-size: 15px; margin-top: 14px; }
+    .footer-brand .footer-phone:hover { color: #fff; }
     .footer-col h3 { font-family: var(--font-body); font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 18px; }
     .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
     .footer-col ul a { font-size: 14.5px; color: rgba(255,255,255,0.65); transition: color var(--transition-fast); }
@@ -506,7 +508,7 @@
 .page-body h2:first-child { margin-top: 0; }
 .page-body p { margin-bottom: 18px; font-size: 1.05rem; }
 .page-body ul { margin: 0 0 18px 22px; }
-.page-body li { margin-bottom: 10px; font-size: 1.03rem; }
+.page-body li { margin-bottom: 10px; font-size: 1.03rem; overflow-wrap: anywhere; }
 .claim-list { list-style:none; margin:0 0 24px; padding:0; }
 .claim-list li { display:flex; gap:12px; align-items:flex-start; margin-bottom:12px; font-weight:500; color: var(--ink); }
 .claim-list li svg { margin-top:3px; }
@@ -523,7 +525,7 @@
 <div class="topbar">
 <div class="topbar-inner">
 <span class="flag-note"><span class="star">★</span> Cash buyer for houses in Peoria County, IL. Close in as little as 7 days</span>
-<div class="topbar-right"><span class="hours">Peoria County cash buyer</span></div>
+<div class="topbar-right"><span class="hours">Peoria County cash buyer</span> <a href="tel:+13092716949">(309) 271-6949</a></div>
 </div>
 </div>
 <header class="header" id="header">
@@ -539,7 +541,7 @@
 <a href="/faq/">FAQ</a>
 <a href="/about/">About</a>
 </nav>
-<div class="header-actions"><a class="header-cta" href="#offer">Get My Cash Offer</a></div>
+<div class="header-actions"><a class="header-phone" href="tel:+13092716949"><svg viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>(309) 271-6949</a><a class="header-cta" href="#offer">Get My Cash Offer</a></div>
 <button aria-label="Toggle menu" class="menu-toggle" id="menu-toggle"><span></span><span></span><span></span></button>
 </div>
 </header>
@@ -599,6 +601,7 @@
 </div>
 <button class="btn btn-red" style="width:100%" type="submit">Get My Cash Offer</button>
 <p style="font-size:12px;color:#666b7e;margin-top:12px;text-align:center;">By submitting, you agree to receive calls and texts from Peoria Cash Buyers, including automated messages. Reply STOP to opt out.</p>
+<p class="form-phone-note" style="font-size:14px;color:var(--ink);margin-top:14px;text-align:center;">Prefer to call? <a href="tel:+13092716949" style="color:var(--red);font-weight:700">(309) 271-6949</a></p>
 <p class="section-note" id="form-status" style="display:none;"></p>
 </form>
 </div>
@@ -628,7 +631,8 @@ async function submitLead(e) {
 <div class="footer-grid">
 <div class="footer-brand">
 <a class="logo" href="/"><div class="logo-icon" style="width:36px;height:36px"><svg fill="none" viewbox="0 0 44 44"><rect fill="#222C55" height="44" rx="8" width="44"></rect><path d="M8 30 L22 16 L36 30" stroke="#C09A4E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path><path d="M13 30 L13 34 L31 34 L31 30" stroke="#D8BC82" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path><path d="M10 34 L34 34" stroke="#9E1B2F" stroke-linecap="round" stroke-width="2"></path></svg></div><span>Peoria Cash Buyers</span></a>
-<p>We buy houses for cash in Peoria County, Illinois. No fees, no agent commissions, no repairs.</p>
+<p>Cash offers for houses in Peoria, Bartonville, Chillicothe, Dunlap, and the rest of Peoria County. No listing and no repair list.</p>
+<a class="footer-phone" href="tel:+13092716949"><svg viewbox="0 0 24 24" style="width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>(309) 271-6949</a>
 </div>
 <div class="footer-col"><h3>Ways We Buy</h3><ul>
 <li><a href="/we-buy-houses/">We Buy Houses</a></li>
@@ -653,6 +657,10 @@ async function submitLead(e) {
 </div>
 </div>
 </footer>
+<div class="mobile-cta-bar">
+<a class="mob-call" href="tel:+13092716949">(309) 271-6949</a>
+<a class="mob-estimate" href="#offer">Get Offer</a>
+</div>
 <script>
 const header = document.getElementById('header');
 window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40));
