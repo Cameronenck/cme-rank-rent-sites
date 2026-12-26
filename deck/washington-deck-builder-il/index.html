@@ -10,6 +10,66 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <!-- LocalBusiness + Service Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://peoriadeckpros.com/#business",
+      "name": "Peoria Deck Pros",
+      "description": "Deck builder serving Washington and Central Illinois. Custom deck construction, repair, composite decks, and staining.",
+      "telephone": "309-220-9113",
+      "url": "https://peoriadeckpros.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Peoria",
+        "addressRegion": "IL",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Washington, IL"
+      },
+      "serviceType": "Deck Building and Repair",
+      "priceRange": "$$"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://peoriadeckpros.com/washington-deck-builder-il/#service",
+      "name": "Deck Building in Washington, IL",
+      "description": "Custom deck construction, repair, composite decks, and staining for homeowners in Washington, IL.",
+      "url": "https://peoriadeckpros.com/washington-deck-builder-il/",
+      "provider": {
+        "@id": "https://peoriadeckpros.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Washington, IL"
+      },
+      "serviceType": "Deck Building and Repair"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://peoriadeckpros.com/washington-deck-builder-il/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://peoriadeckpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Deck Building in Washington, IL",
+          "item": "https://peoriadeckpros.com/washington-deck-builder-il/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
     /* ============================================================
        PEORIA DECK PROS — Heritage Design System
