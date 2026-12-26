@@ -18,3 +18,40 @@
   for = "/images/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000, immutable"
+
+# Same-city clone URLs retired 2026-12-26. force=true so the existing HTML files do not win.
+[[redirects]]
+  from = "/powell-north/"
+  to = "/powell/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/powell-north"
+  to = "/powell/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trotwood-township/"
+  to = "/trotwood/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trotwood-township"
+  to = "/trotwood/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wadsworth-township/"
+  to = "/wadsworth/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wadsworth-township"
+  to = "/wadsworth/"
+  status = 301
+  force = true

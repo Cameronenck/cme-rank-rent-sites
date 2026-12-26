@@ -1,0 +1,8 @@
+# Same-city clone URLs retired 2026-12-26.
+# 301! forces the redirect even though the HTML files still exist.
+/powell-north/        /powell/     301!
+/powell-north         /powell/     301!
+/trotwood-township/   /trotwood/   301!
+/trotwood-township    /trotwood/   301!
+/wadsworth-township/  /wadsworth/  301!
+/wadsworth-township   /wadsworth/  301!
