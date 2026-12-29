@@ -55,3 +55,16 @@
   to = "/wadsworth/"
   status = 301
   force = true
+
+# Duplicate Marysville URL retired 2026-12-29. Canonical city page is /marysville/.
+[[redirects]]
+  from = "/marysville-union/"
+  to = "/marysville/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/marysville-union"
+  to = "/marysville/"
+  status = 301
+  force = true

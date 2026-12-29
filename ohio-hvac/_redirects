@@ -6,3 +6,7 @@
 /trotwood-township    /trotwood/   301!
 /wadsworth-township/  /wadsworth/  301!
 /wadsworth-township   /wadsworth/  301!
+
+# Duplicate Marysville URL retired 2026-12-29. Canonical city page is /marysville/.
+/marysville-union/    /marysville/ 301!
+/marysville-union     /marysville/ 301!
