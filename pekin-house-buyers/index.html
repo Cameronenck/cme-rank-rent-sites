@@ -326,6 +326,8 @@
     .recent-section { background: var(--paper); }
     .recent-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
     .recent-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 28px 26px; display: flex; flex-direction: column; }
+    a.recent-card:hover { border-color: var(--gold); box-shadow: var(--shadow-sm); }
+    a.recent-card:hover .recent-town { color: var(--red); }
     .recent-town { font-family: var(--font-heading); font-size: 1.25rem; color: var(--ink); margin-bottom: 6px; }
     .recent-type { font-size: 14.5px; color: var(--body-color); flex: 1; }
     .recent-close { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13.5px; font-weight: 600; color: var(--red); }
@@ -385,6 +387,8 @@
     .about-photo::before { content: ""; position: absolute; inset: 24px -24px -24px 24px; border: 2px solid var(--gold); border-radius: var(--radius-lg); opacity: 0.55; }
     .about-content h2 { font-size: clamp(1.9rem, 3.4vw, 2.5rem); margin-bottom: 18px; }
     .about-content p { margin-bottom: 16px; font-size: 1.05rem; }
+    .about-content a { color: var(--red); font-weight: 600; }
+    .about-content a:hover { color: var(--red-deep); }
     .about-content .about-bullets { list-style: none; display: flex; flex-direction: column; gap: 12px; margin: 24px 0 32px; }
     .about-content .about-bullets li { display: flex; align-items: center; gap: 12px; font-size: 15.5px; font-weight: 500; color: var(--ink); }
     .about-content .about-bullets svg { width: 18px; height: 18px; stroke: var(--red); fill: none; stroke-width: 2.5; flex-shrink: 0; }
@@ -402,7 +406,10 @@
     .area-chip.primary { background: var(--red); color: #fff; }
     .area-chip.secondary { background: rgba(255,255,255,0.08); border: 1px solid var(--navy-line); color: rgba(255,255,255,0.85); }
     .area-chip.secondary:hover { background: rgba(255,255,255,0.14); border-color: rgba(201,138,91,0.4); }
+    a.area-chip { cursor: pointer; }
     .area-note { text-align: center; margin-top: 28px; font-size: 13.5px; color: rgba(255,255,255,0.6); }
+    .area-note a { color: var(--gold-soft); font-weight: 600; }
+    .area-note a:hover { color: #fff; }
 
     /* ============================================================ FAQ ============================================================ */
     .faq-section { background: var(--paper); }
@@ -415,6 +422,7 @@
     .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding var(--transition-base); padding: 0 28px; }
     .faq-item.open .faq-a { max-height: 500px; padding: 0 28px 24px; }
     .faq-a p { font-size: 15.5px; color: var(--body-color); line-height: 1.75; }
+    .faq-a a { color: var(--red); font-weight: 700; }
 
     /* ============================================================ ARTICLES ============================================================ */
     .articles-section { background: var(--paper); }
@@ -662,11 +670,11 @@
 -->
 <section class="recent-section section-pad" id="recently-bought">
 <div class="container">
-<div class="section-head"><div class="eyebrow">Recently Bought</div><h2>Real Homes We&rsquo;ve Bought in Tazewell County</h2><p>A few houses we have purchased in Morton, Creve Coeur, East Peoria, and Washington.</p></div>
+<div class="section-head"><div class="eyebrow">Recently Bought</div><h2>Real Homes We&rsquo;ve Bought in Tazewell County</h2><p>A few houses we have purchased in Morton, Creve Coeur, <a href="/east-peoria/" style="color:var(--red);font-weight:600">East Peoria</a>, and Washington.</p></div>
 <div class="recent-grid">
 <div class="recent-card"><h3 class="recent-town">Morton, IL</h3><p class="recent-type">4-bedroom, 2-bath single-family home</p><div class="recent-close">Closed in 30 days</div></div>
 <div class="recent-card"><h3 class="recent-town">Creve Coeur, IL</h3><p class="recent-type">4-bedroom, 1-bath single-family home</p><div class="recent-close">Closed in 29 days</div></div>
-<div class="recent-card"><h3 class="recent-town">East Peoria, IL</h3><p class="recent-type">2-bedroom, 1-bath single-family home</p><div class="recent-close">Closed in 22 days</div></div>
+<a class="recent-card" href="/east-peoria/"><h3 class="recent-town">East Peoria, IL</h3><p class="recent-type">2-bedroom, 1-bath single-family home</p><div class="recent-close">Closed in 22 days</div></a>
 <div class="recent-card"><h3 class="recent-town">Washington, IL</h3><p class="recent-type">2-bedroom, 1-bath single-family home</p><div class="recent-close">Closed in 43 days</div></div>
 </div>
 <p class="recent-note">Close in as little as 7 days, or on the date you choose. Most Tazewell County sellers pick 2&ndash;6 weeks out. The towns and closing days above come from our actual purchases. Every house and every seller is different, so your timeline may vary.</p>
@@ -742,7 +750,7 @@
 <div class="about-content">
 <div class="eyebrow" style="justify-content:flex-start">About Us</div>
 <h2>A cash buyer for Pekin and Tazewell County</h2>
-<p>Pekin House Buyers is a brand of TruOffer LLC. We buy houses directly for cash in Pekin, East Peoria, Morton, Washington, and the rest of Tazewell County, with no listing, no repair list, and no fees.</p>
+<p>Pekin House Buyers is a brand of TruOffer LLC. We buy houses directly for cash in Pekin, <a href="/east-peoria/">East Peoria</a>, Morton, Washington, and the rest of Tazewell County, with no listing, no repair list, and no fees.</p>
 <p>TruOffer has bought more than 100 homes. For Pekin and Tazewell County sellers, we keep it to a clear offer, a straight conversation, and a closing date that fits a move, a court calendar, or a house that still has belongings in it. You can say no at any point.</p>
 <div class="about-person">
 <div class="person-icon">MT</div>
@@ -758,7 +766,7 @@
 <div class="section-head on-dark"><div class="eyebrow on-dark">Where We Buy</div><h2>Pekin, East Peoria, and the rest of Tazewell County</h2><p>The county yearbook lists 16 incorporated cities and villages, and we buy in those towns.</p></div>
 <div class="area-chips">
 <span class="area-chip primary">Pekin</span>
-<span class="area-chip secondary">East Peoria</span>
+<a class="area-chip secondary" href="/east-peoria/">East Peoria</a>
 <span class="area-chip secondary">Morton</span>
 <span class="area-chip secondary">Washington</span>
 <span class="area-chip secondary">Delavan</span>
@@ -774,7 +782,7 @@
 <span class="area-chip secondary">Armington</span>
 <span class="area-chip secondary">Deer Creek</span>
 </div>
-<p class="area-note">Pekin is the county seat, and East Peoria, Morton, and Washington are the next largest cities. Deer Creek lies partly in Woodford County, so if your street is near a town line, call and ask.</p>
+<p class="area-note">Pekin is the county seat, and <a href="/east-peoria/">East Peoria</a>, Morton, and Washington are the next largest cities. Deer Creek lies partly in Woodford County, so if your street is near a town line, call and ask.</p>
 </div>
 </section>
 
@@ -782,7 +790,7 @@
 <div class="container">
 <div class="section-head"><div class="eyebrow">FAQ</div><h2>Common Questions</h2></div>
 <div class="faq-list">
-<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you buy houses all over Tazewell County, or just Pekin?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>We buy in Pekin and the other incorporated towns in Tazewell County, including East Peoria, Morton, Washington, Creve Coeur, Marquette Heights, Tremont, and the smaller villages. Deer Creek sits partly in Woodford County, so call if you are unsure about your address.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you buy houses all over Tazewell County, or just Pekin?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>We buy in Pekin and the other incorporated towns in Tazewell County, including <a href="/east-peoria/">East Peoria</a>, Morton, Washington, Creve Coeur, Marquette Heights, Tremont, and the smaller villages. Deer Creek sits partly in Woodford County, so call if you are unsure about your address.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How is a cash offer different from listing with an agent?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>You skip the listing, showings, and a buyer&rsquo;s loan approval, and we make a direct cash offer. You can close in as little as 7 days, or pick a later date.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How do you calculate your cash offer?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>We estimate what the house could sell for after repairs, subtract the repair cost, then subtract our holding costs and margin. The remainder is the cash offer.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can you buy a house that&rsquo;s behind on property taxes or has liens?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>Yes. Tazewell County bills property tax in two installments, and unpaid taxes can go to a county tax sale. We can still review the house, and the title company sorts liens at closing.</p></div></div>
@@ -843,6 +851,7 @@
 <li><a href="/faq/">FAQ</a></li>
 <li><a href="/about/">About</a></li>
 <li><a href="/contact/">Contact</a></li>
+<li><a href="/east-peoria/">East Peoria</a></li>
 <li><a href="/blog/inherited-house-tazewell-county/">Inherited House Guide</a></li>
 <li><a href="/blog/foreclosure-options-illinois/">Foreclosure Guide</a></li>
 <li><a href="/privacy-policy/">Privacy Policy</a></li>

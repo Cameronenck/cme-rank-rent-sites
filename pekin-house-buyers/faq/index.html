@@ -510,6 +510,9 @@
 .page-body p { margin-bottom: 18px; font-size: 1.05rem; }
 .page-body ul { margin: 0 0 18px 22px; }
 .page-body li { margin-bottom: 10px; font-size: 1.03rem; }
+.page-body a { color: var(--red); font-weight: 600; }
+.page-body a:hover { color: var(--red-deep); }
+.faq-a a { color: var(--red); font-weight: 700; }
 .claim-list { list-style:none; margin:0 0 24px; padding:0; }
 .claim-list li { display:flex; gap:12px; align-items:flex-start; margin-bottom:12px; font-weight:500; color: var(--ink); }
 .claim-list li svg { margin-top:3px; }
@@ -548,7 +551,7 @@
 <section class="page-body"><div class="container"><h2>Questions Pekin sellers ask</h2>
 <p>These are short answers for houses in Pekin and Tazewell County. Probate and foreclosure files sit at the courthouse in Pekin, and property tax is billed in two installments. If your situation involves a court decree, also talk with an attorney.</p>
 <p>If you need the sale steps instead, see <a href="/how-it-works/">How It Works</a>. Inherited houses are covered on the <a href="/blog/inherited-house-tazewell-county/">Tazewell County probate guide</a>.</p>
-<div class="faq-list" style="margin-top:24px;"><div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you buy houses all over Tazewell County, or just Pekin?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>We buy in Pekin, the county seat, and in East Peoria, Morton, Washington, Creve Coeur, Tremont, Marquette Heights, and the smaller Tazewell villages. Deer Creek sits partly in Woodford County, so if your street is near a town line, send the address and we will say whether we can look at it.</p></div></div>
+<div class="faq-list" style="margin-top:24px;"><div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you buy houses all over Tazewell County, or just Pekin?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>We buy in Pekin, the county seat, and in <a href="/east-peoria/">East Peoria</a>, Morton, Washington, Creve Coeur, Tremont, Marquette Heights, and the smaller Tazewell villages. Deer Creek sits partly in Woodford County, so if your street is near a town line, send the address and we will say whether we can look at it.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What if my rental property has tenants in it?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>Yes. Occupied rentals in Pekin and nearby towns can sell with the tenant still there, so you do not have to finish an eviction first. The lease generally stays with the property, and deposit records should go to closing.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How is a cash offer different from listing with an agent?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>A listing waits on photos, showings, and a buyer loan, while a cash offer is direct and has no lender appraisal. You can close in as little as 7 days, or pick a later date that fits a move or a court calendar.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can you buy a house that&#x27;s behind on property taxes?<svg viewbox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></button><div class="faq-a"><p>Yes. The Tazewell County Treasurer bills real estate tax in two installments, and unpaid tax can be sold at the county tax sale. We can still review the house, and the title company addresses tax liens and other liens at closing. Ask the treasurer about your bill.</p></div></div>
@@ -638,6 +641,7 @@ async function submitLead(e) {
 <li><a href="/faq/">FAQ</a></li>
 <li><a href="/about/">About</a></li>
 <li><a href="/contact/">Contact</a></li>
+<li><a href="/east-peoria/">East Peoria</a></li>
 <li><a href="/privacy-policy/">Privacy Policy</a></li>
 <li><a href="/terms/">Terms</a></li>
 </ul></div>
